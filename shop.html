@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop</title>
+  <link rel="stylesheet" href="styleShop.css">
+  <style>
+    .filter { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .filters { display: flex; gap: 10px; }
+    select { padding: 8px; border-radius: 4px; border: 1px solid #ccc; }
+    .shop-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+    .item { border: 1px solid #ddd; border-radius: 8px; padding: 15px; text-align: center; background-color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .item img { width: 100px; height: auto; }
+    .item h3 { margin: 10px 0 5px; }
+    .item p { margin: 0 0 10px; color: #555; }
+    .item .price { font-weight: bold; color: #e57c00; }
+    .item button {
+      padding: 10px 20px;
+      background-color: #ff66b2;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .item button:hover { background-color: #e055a0; }
+    .sidebar { margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img class="img-logo" src="../images/tomato-chef.png" alt="logo">
+      <h1 class="name">Plushiee</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="search">
+      <img src="../images/search-icon.png" alt="searchicon">
+    </div>
+  </header>
+
+  <div class="filter">
+    <div class="filters">
+      <label>Category:</label>
+      <select>
+        <option>All</option>
+        <option>Fruit Plush</option>
+      </select>
+      <label>Color:</label>
+      <select>
+        <option>All</option>
+        <option>Yellow</option>
+      </select>
+    </div>
+    <div><strong>8 Items Available</strong></div>
+  </div>
+
+  <div class="shop-grid">
+    <!-- Repeat for 4 identical items -->
+    <div class="item">
+      <img src="../images/pineapple-plush.png" alt="Pineapple Plush">
+      <h3>Fruit Plush</h3>
+      <p>Pineapple Plush</p>
+      <p class="price">$15.99</p>
+      <button>Add to cart</button>
+    </div>
+    <div class="item">
+      <img src="../images/pineapple-plush.png" alt="Pineapple Plush">
+      <h3>Fruit Plush</h3>
+      <p>Pineapple Plush</p>
+      <p class="price">$15.99</p>
+      <button>Add to cart</button>
+    </div>
+    <div class="item">
+      <img src="../images/pineapple-plush.png" alt="Pineapple Plush">
+      <h3>Fruit Plush</h3>
+      <p>Pineapple Plush</p>
+      <p class="price">$15.99</p>
+      <button>Add to cart</button>
+    </div>
+    <div class="item">
+      <img src="../images/pineapple-plush.png" alt="Pineapple Plush">
+      <h3>Fruit Plush</h3>
+      <p>Pineapple Plush</p>
+      <p class="price">$15.99</p>
+      <button>Add to cart</button>
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <h3>Our Favorites</h3>
+    <!-- Placeholder for favorites section -->
+    <p>🌟 Fan-picked plushies and top sellers</p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <img class="footer-img" src="../images/tomato-chef.png" alt="logo">
+      <div class="store-info">
+        <h4>Store Info</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Terms of Services</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="contact-info">
+        <h4>Contact Us</h4>
+        <div class="icons">
+          <a href="#">📌</a>
+          <a href="#">📘</a>
+          <a href="#">📸</a>
+          <a href="#">🐦</a>
+        </div>
+      </div>
+      <img class="footer-img" src="../images/bunny-pals.webp" alt="plushie">
+    </div>
+  </footer>
+
+</body>
+</html>
